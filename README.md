@@ -79,7 +79,7 @@ rnative-movieapp/
 ### 1. Repoyu Klonla
 
 ```bash
-git clone https://github.com/kullanici-adi/rnative-movieapp.git
+git clone https://github.com/furkan-culha/movieApp.git
 cd rnative-movieapp
 ```
 
